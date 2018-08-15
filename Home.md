@@ -20,7 +20,7 @@
 
      BPMN diagrams in the Activiti server used as the workflow engine for the system prototype. 
 
-**_Here are the list of files to show the technical details of the project_**
+**_Here are the list of link to the technical details of the project_**
 
 1. Overview of the Source Code and Data Backup
 
@@ -31,4 +31,5 @@
      [Installation and deployment manual](https://github.com/usc-collaboration-1/Application_for_System_Prototype/tree/master/Docs/Technical_Manual/Environment%20setup%20guideline/Installation%20and%20deployment%20manual)
 
 3. User manual
+
      [User manual](https://github.com/usc-collaboration-1/Application_for_System_Prototype/tree/master/Docs/User_Manual)
