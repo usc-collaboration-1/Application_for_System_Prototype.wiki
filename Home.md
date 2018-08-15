@@ -28,8 +28,8 @@
 
 2. Installation and deployment manual
 
-     [Installation and deployment manual](https://github.com/usc-collaboration-1/Application_for_System_Prototype/tree/master/Docs/Technical_Manual/Environment%20setup%20guideline/Installation%20and%20deployment%20manual)
+     [list of Installation and deployment manuals](https://github.com/usc-collaboration-1/Application_for_System_Prototype/tree/master/Docs/Technical_Manual/Environment%20setup%20guideline/Installation%20and%20deployment%20manual)
 
 3. User manual
 
-     [User manual](https://github.com/usc-collaboration-1/Application_for_System_Prototype/tree/master/Docs/User_Manual)
+     [User Manual.docx](https://github.com/usc-collaboration-1/Application_for_System_Prototype/tree/master/Docs/User_Manual)
